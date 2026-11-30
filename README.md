@@ -109,7 +109,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-A self-contained Flask project (29 files): top-level directories include `data/`, `dataproc.egg-info/`, `src/`, `static/`, `templates/`, `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+A self-contained Flask project (23 files): top-level directories include `data/`, `dataproc.egg-info/`, `src/`, `static/`, `templates/`, `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
